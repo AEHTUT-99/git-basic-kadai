@@ -2,12 +2,12 @@
  cd git_challenge
  git init
  touch hello_world.txt
- echo " Hello,world! " >> hello_world.txt
+ echo "Hello,world!" >> hello_world.txt
  git add hello_world.txt
  git commit -m "hello_world.txtを追加"
- echo " こんにちは、世界！" >> hello_world.txt
+ echo "こんにちは、世界！" >> hello_world.txt
  git add hello_world.txt
- git_challenge % git commit -m " 日本語訳を追記　" >> hello_world.txt
+ git commit -m "日本語訳を追記" 
  git log --oneline
-1b00d8b (HEAD -> main)  日本語訳を追記　
-658ea97 hello_world.txtを追加
+ 519e392 (HEAD -> main) 日本語訳を追記
+b0a115f hello_world.txtを追加
